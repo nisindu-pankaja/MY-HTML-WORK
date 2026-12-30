@@ -1,5 +1,5 @@
 const form= document.getElementById("contactinfo");
-emailjs.init("sN2Lwv7pblbB6Oa58");
+emailjs.init("6nqNIZdLFGQ1UcT3Y");
 
 form.addEventListener("submit", function(event){
 event.preventDefault();
