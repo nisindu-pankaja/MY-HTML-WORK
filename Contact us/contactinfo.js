@@ -11,7 +11,7 @@ window.addEventListener("pageshow", function() {
     form.reset();
 });
 
-emailjs.sendForm("service_222", "template_q1o9ebt", form)
+emailjs.sendForm("service_222", "template_bgx746n", form)
         .then(function () {
             window.location.href = "success.html";
         })
