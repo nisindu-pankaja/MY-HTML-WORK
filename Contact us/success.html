@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="success.js"></script>
+</head>
+<body>
+       <main class="min-h-screen flex items-start pt-24 justify-center bg-slate-100 p-4">
+        <div class="rounded-lg overflow-hidden shadow-xl max-w-md w-full">
+            <section class="bg-blue-300 p-12 py-7 flex items-center justify-center">
+            <div>
+                <img src="check.png"
+                     class="object-contain w-20 h-20 brightness-0 invert"
+                     alt="success checkmark">
+            </div>
+            </section>
+            <section class="bg-white px-8 pt-4 pb-12">
+                <div class="flex-col text-center flex items-center justify-center">
+                    <h2 class="text-4xl font-sans text-slate-800 font-semibold">Great!</h2>
+                    <p class="text-sm text-slate-500 mt-2">Please Check Your Email-<span id="userEmail"></span></p>
+                    <a class="mt-6 inline-block px-8 py-2.5 bg-blue-400 hover:bg-blue-500 text-white font-semibold rounded-full shadow-md transition"
+                        href="contactinfo.html">OK</a>
+                </div>
+            </section>
+        </div>
+       </main>
+</body>
+</html>
